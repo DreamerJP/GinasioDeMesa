@@ -161,7 +161,7 @@ const GIZ_LEVANTADO = [
   [0, 0, '#d6cdc0'], [1, -1, '#ece6da'], [2, -2, '#ece6da'], [3, -3, '#ece6da'], [4, -4, '#ece6da'],
   [2, -1, '#a99f91'], [3, -2, '#a99f91'], [4, -3, '#a99f91'], [5, -4, '#a99f91'],
 ];
-const DESENHOS_DO_GIZ = ['coelho', 'c4-na-arvore', 'trevo', 'pipoca', 'granola'];
+const DESENHOS_DO_GIZ = ['coelho', 'c4-na-arvore', 'trevo', 'pipoca', 'granola', 'ratinho'];
 const FOTOS_DO_QUADRO = ['grupo'];
 const CORES_DO_GIZ = ['#d6cdc0', '#c9c0b3', '#e3dbce'];
 const VIZINHOS_DO_PIXEL = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
