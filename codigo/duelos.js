@@ -513,9 +513,12 @@ function mostrarDueloDecidido(duelo) {
 }
 
 function mostrarConvite(duelo) {
+  const palco = palcoDoDuelo(duelo);
+  palco.classList.add('desafio');
+  palco.append(criar('span', 'faisca'));
   abrirConquista({
     topo: 'Desafio!',
-    palco: [palcoDoDuelo(duelo)],
+    palco: [palco],
     texto: `${nomeNoDuelo(duelo.desafiante)} desafiou você em ${duelo.jogoDoDuelo.nome}.`,
     detalhe: duelo.provocacao ? `"${duelo.provocacao}"` : `Responda até ${formatoDiaCurto.format(duelo.ate)}.`,
     botaoContinuar: 'Depois',

@@ -522,6 +522,19 @@ select.campo {
 .duelo-palco .foto { width: 72px; height: 72px; }
 .duelo-palco:has(.vencedor) .foto:not(.vencedor) { opacity: 0.45; filter: grayscale(1); }
 .contra { color: var(--tinta-suave); font-size: 20px; text-transform: uppercase; }
+.duelo-palco.desafio { position: relative; }
+.faisca {
+  position: absolute; left: 50%; top: 50%; width: 280px; aspect-ratio: 140 / 96; translate: -50% -50%;
+  background: url(midia/duelos/faisca.webp) 0 0 / 2700% 100% no-repeat;
+  image-rendering: pixelated; pointer-events: none; opacity: 0;
+}
+.conquista.animando .desafio > .foto:first-child { animation: rosto-da-esquerda 300ms steps(5, end) 80ms both; }
+.conquista.animando .desafio > .foto:nth-child(3) { animation: rosto-da-direita 300ms steps(5, end) 80ms both; }
+.conquista.animando .desafio > .contra { animation: impacto-do-vs 240ms steps(4, end) 380ms both; }
+.conquista.animando .desafio > .faisca { animation: faisca-estoura 900ms steps(27, jump-none) 380ms forwards; }
+@keyframes rosto-da-esquerda { from { opacity: 0; transform: translateX(-90px); } 80% { opacity: 1; transform: translateX(6px); } }
+@keyframes rosto-da-direita { from { opacity: 0; transform: translateX(90px); } 80% { opacity: 1; transform: translateX(-6px); } }
+@keyframes faisca-estoura { from { opacity: 1; } to { opacity: 1; background-position: 100% 0; } }
 
 .linhas-de-duelo { display: grid; gap: 10px; padding: 0; list-style: none; }
 #mais-do-mes { display: flex; margin: 10px auto 0; }
