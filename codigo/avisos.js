@@ -130,9 +130,17 @@ function revelarPodio(cartao, aoTerminar) {
   const lugares = [3, 2, 1].map(degrau => cartao.querySelector(`.podio-lugar[data-degrau="${degrau}"]`)).filter(lugar => lugar.children.length);
   const animacoes = [];
   const relogios = [];
+  const podio = cartao.querySelector('.podio');
+  podio.querySelector('.confete')?.remove();
+  const confete = criar('div', 'confete');
+  confete.addEventListener('animationend', () => confete.remove());
+  podio.append(confete);
   let tocou = false;
   const soar = () => {
-    if (!tocou) tocar('campeao');
+    if (!tocou) {
+      tocar('campeao');
+      confete.classList.add('estoura');
+    }
     tocou = true;
   };
   let momento = PAUSA_ANTES_DO_PODIO;

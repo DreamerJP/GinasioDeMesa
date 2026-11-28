@@ -1077,8 +1077,15 @@ button.linha-acesso { cursor: pointer; }
 }
 
 .celebracao-titulo { font-size: 20px; }
-.celebracao-centro .podio { margin-top: 64px; }
+.celebracao-centro .podio { margin-top: 64px; isolation: isolate; }
 .celebracao-centro .podio-pessoa { pointer-events: none; }
+.confete {
+  position: absolute; left: 0; bottom: 0; z-index: -1; width: 100%; height: 200%;
+  background: url(midia/site/confete.webp) 0 0 / 5200% 100% no-repeat;
+  image-rendering: pixelated; pointer-events: none; visibility: hidden;
+}
+.confete.estoura { visibility: visible; animation: confete-estoura 3.47s steps(52, jump-none) forwards; }
+@keyframes confete-estoura { to { background-position: 100% 0; } }
 .celebracao-frases { display: grid; gap: 14px; width: 100%; margin-top: 10px; text-align: left; }
 .celebracao-frases:empty { display: none; }
 .balao-centro::before { left: calc(50% - 12px); }
