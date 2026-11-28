@@ -463,7 +463,12 @@ function ligarDuelos() {
 }
 
 function palcoDoDuelo(duelo) {
-  return rostosDoDuelo(duelo, 'duelo-palco');
+  const palco = rostosDoDuelo(duelo, 'duelo-palco');
+  const vs = criar('img', 'contra');
+  vs.src = 'midia/duelos/vs.webp';
+  vs.alt = 'contra';
+  palco.querySelector('.contra').replaceWith(vs);
+  return palco;
 }
 
 function marcarDueloVisto(chave) {

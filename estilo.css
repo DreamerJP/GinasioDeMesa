@@ -520,6 +520,7 @@ select.campo {
 @media (prefers-reduced-motion: reduce) { .entrando { animation: none; } }
 .duelo-palco { display: flex; align-items: center; gap: 14px; }
 .duelo-palco .foto { width: 72px; height: 72px; }
+.duelo-palco .contra { width: 56px; filter: drop-shadow(2px 2px 0 var(--tinta)); }
 .duelo-palco:has(.vencedor) .foto:not(.vencedor) { opacity: 0.45; filter: grayscale(1); }
 .contra { color: var(--tinta-suave); font-size: 20px; text-transform: uppercase; }
 .duelo-palco.desafio { position: relative; }
